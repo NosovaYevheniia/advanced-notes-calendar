@@ -3,7 +3,7 @@
 ## 1.Project description:
 A fully customizable application that combines notes, calendars, task management, and habit tracking into a single workspace. The application aims to provide personalized dashboards, customizable themes, interactive widgets, offline access, and cross-device synchronization, allowing users to organize their daily lives according to their individual needs and preferences.
 
-## 2.Technologies used:
+## 2.Technologies:
 - Python;
 - Django framework;
 - HTML/CSS;
@@ -39,3 +39,5 @@ A fully customizable application that combines notes, calendars, task management
 | Push notifications             | Web Push + pywebpush                |
 | Offline access                 | Service Workers + IndexedDB         |
 | Cross-device synchronization   | Django Backend + Database           |
+
+## 5.Commands:

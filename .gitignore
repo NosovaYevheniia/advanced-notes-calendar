@@ -1,0 +1,28 @@
+#Commands:
+# mkdir personal_workspace - create the project
+# python -m venv .venv
+# Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope Process
+# .\.venv\Scripts\Activate.ps1
+# pip install django
+# django-admin startproject config .
+
+# python manage.py startapp accounts
+# python manage.py startapp notes
+# python manage.py startapp calendar_app
+# python manage.py startapp tasks
+# python manage.py startapp dashboard
+# python manage.py startapp personalization
+
+# python manage.py makemigrations
+# python manage.py migrate
+
+# python manage.py createsuperuser
+
+.venv/
+__pycache__/
+*.pyc
+db.sqlite3
+.env
+.idea/
+.vscode/
+media/
