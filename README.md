@@ -39,5 +39,3 @@ A fully customizable application that combines notes, calendars, task management
 | Push notifications             | Web Push + pywebpush                |
 | Offline access                 | Service Workers + IndexedDB         |
 | Cross-device synchronization   | Django Backend + Database           |
-
-## 5.Commands:
